@@ -87,20 +87,20 @@ export const servicePages: ServicePage[] = [
   {
     id: 'web-design',
     path: '/web-design/',
-    title: 'Website Design & Development | Zach of All Trades Cape Town',
+    title: 'Web Design Cape Town from R2,500 | Zach of All Trades',
     description:
-      'Website design and development from R2,500. Professional, business and e-commerce sites, quoted around the pages and features you need.',
-    h1: 'Website design and development',
+      'Compare Cape Town web design prices from R2,500, business websites from R3,900 and online shops from R7,500. See our work and request a quote from ZOAT.',
+    h1: 'Website design in Cape Town',
     kicker: 'Web',
     quoteService: 'Website Development',
     image: '/media/hangar.jpg',
     imageAlt: 'Zach of All Trades studio hangar used as the web design page still',
     intro:
-      'Website design and development is quoted around the project — pages, functionality and integrations — from clear starting prices. Advertising is a separate service.',
+      'We build websites for Cape Town businesses. Tell us what a customer should be able to do, from requesting a quote on WhatsApp to paying for an order online.',
     sections: [
       {
         heading: 'Starting prices',
-        body: 'R2,500 is the starting price for a professional website. The quote is written around the pages and features the project actually needs.',
+        body: 'Professional websites start at R2,500. Your quote depends on the pages, features and integrations you need.',
         items: [
           'Professional Website — from R2,500',
           'Business Website — from R3,900',
@@ -121,7 +121,9 @@ export const servicePages: ServicePage[] = [
       { href: '/#web', label: 'Full website packages and details' },
       { href: '/#care', label: 'Website maintenance' },
       { href: '/#ads', label: 'Advertising management' },
-      { href: site.studioUrl, label: 'ZOAT Studio work' },
+      { href: `${site.studioUrl}/work`, label: 'See our web design portfolio' },
+      { href: `${site.studioUrl}/work/thenextgen`, label: 'How we built TheNextGen online shop' },
+      { href: `${site.studioUrl}/contact`, label: 'Request a website quote from ZOAT Studio' },
     ],
   },
   {
