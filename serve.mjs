@@ -33,7 +33,15 @@ function send(res, code, file) {
 }
 
 const server = http.createServer((req, res) => {
-  const url = decodeURIComponent((req.url ?? '/').split('?')[0] || '/')
+  const pathname = (req.url ?? '/').split('?')[0] || '/'
+  let url
+  try {
+    url = decodeURIComponent(pathname)
+  } catch {
+    res.writeHead(400)
+    res.end()
+    return
+  }
   const rel = url.replace(/^\/+/, '') || 'index.html'
   const requested = path.normalize(path.join(root, rel))
   if (!requested.startsWith(root)) {
